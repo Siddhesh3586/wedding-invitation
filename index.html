@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ShaadiDost — Wedding Invitation Maker | Card banao, link bhejo</title>
+<meta name="description" content="ShaadiDost se premium digital wedding invitation banao — 4 themes, live countdown, functions, shareable guest link aur RSVP. Sab kuch browser mein, koi login nahi.">
+<meta property="og:title" content="ShaadiDost — Wedding Invitation Maker">
+<meta property="og:description" content="Card banao, link bhejo. Premium digital shaadi invitation with themes, countdown and RSVP.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='38' cy='58' r='26' fill='none' stroke='%23c4932b' stroke-width='9'/%3E%3Ccircle cx='62' cy='58' r='26' fill='none' stroke='%237a1f2b' stroke-width='9'/%3E%3Cpath d='M50 8l7 14-7 8-7-8z' fill='%23c4932b'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="marigold">
+<div class="petals" aria-hidden="true"></div>
+<header class="topbar">
+  <a class="brand" href="./" aria-label="ShaadiDost home"><span class="brand-mark" aria-hidden="true">💍</span> Shaadi<strong>Dost</strong></a>
+  <div class="top-actions">
+    <button class="btn ghost" id="sampleBtn" type="button">Sample bharo</button>
+    <button class="btn primary" id="shareTopBtn" type="button">Link bhejo ↗</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero reveal">
+    <p class="eyebrow">DIGITAL SHAADI CARD · BINA PRINTING KE</p>
+    <h1>Card banao,<br><em>link bhejo.</em></h1>
+    <p class="lede">Naam, tareekh aur venue daalo — premium invitation taiyaar. Ek shareable link mein poora card, live countdown aur RSVP mehmanon tak pahuncha do.</p>
+    <div class="hero-stats" aria-label="ShaadiDost highlights">
+      <div><b data-count="4">0</b><span>premium themes</span></div>
+      <div><b data-count="3">0</b><span>functions tak</span></div>
+      <div><b><span data-count="100">0</span>%</b><span>free · no login</span></div>
+    </div>
+    <p class="sample-note" id="sampleNote">Neeche sample naam (Aarav &amp; Priya) dikh rahe hain — apne naam daalte hi card tumhara ho jayega. Draft isi browser mein save hota hai.</p>
+  </section>
+
+  <div class="layout">
+    <section class="panel editor reveal" id="editorPanel" aria-labelledby="editorTitle">
+      <h2 id="editorTitle">✍️ Apni details</h2>
+
+      <div class="field-row">
+        <label>Dulha ka naam
+          <input id="groom" type="text" maxlength="30" autocomplete="off" placeholder="Aarav">
+        </label>
+        <label>Dulhan ka naam
+          <input id="bride" type="text" maxlength="30" autocomplete="off" placeholder="Priya">
+        </label>
+      </div>
+
+      <label>Upar wali line
+        <input id="blessing" type="text" maxlength="60" placeholder="Shri Ganeshaya Namah 🙏">
+      </label>
+      <label>Parivaar / host line
+        <input id="hosts" type="text" maxlength="90" placeholder="Sharma parivaar aapko sadar aamantrit karta hai">
+      </label>
+
+      <div class="field-row">
+        <label>Shaadi ki tareekh
+          <input id="date" type="date">
+        </label>
+        <label>Samay
+          <input id="time" type="time">
+        </label>
+      </div>
+
+      <label>Venue
+        <input id="venue" type="text" maxlength="70" placeholder="The Royal Lawns, Banquet Hall">
+      </label>
+      <label>Sheher / pata
+        <input id="city" type="text" maxlength="70" placeholder="Panvel, Maharashtra">
+      </label>
+      <label>Chhota sa sandesh
+        <textarea id="message" rows="2" maxlength="160" placeholder="Aapki upasthiti hi hamari sabse badi khushi hogi."></textarea>
+      </label>
+
+      <fieldset class="functions">
+        <legend>Functions (jo chahiye, on karo)</legend>
+        <div class="fn" data-fn="0">
+          <label class="switch"><input type="checkbox" class="fn-on" checked><span></span> Haldi</label>
+          <input type="date" class="fn-date" aria-label="Haldi date">
+          <input type="time" class="fn-time" aria-label="Haldi time">
+        </div>
+        <div class="fn" data-fn="1">
+          <label class="switch"><input type="checkbox" class="fn-on" checked><span></span> Sangeet</label>
+          <input type="date" class="fn-date" aria-label="Sangeet date">
+          <input type="time" class="fn-time" aria-label="Sangeet time">
+        </div>
+        <div class="fn" data-fn="2">
+          <label class="switch"><input type="checkbox" class="fn-on"><span></span> Reception</label>
+          <input type="date" class="fn-date" aria-label="Reception date">
+          <input type="time" class="fn-time" aria-label="Reception time">
+        </div>
+      </fieldset>
+
+      <h3 class="theme-title">Theme chuno</h3>
+      <div class="themes" role="radiogroup" aria-label="Invitation theme">
+        <button type="button" class="theme active" data-theme-pick="marigold" role="radio" aria-checked="true"><i class="sw marigold"></i>Genda Phool<small>Maroon · sona</small></button>
+        <button type="button" class="theme" data-theme-pick="rose" role="radio" aria-checked="false"><i class="sw rose"></i>Gulab<small>Blush · wine</small></button>
+        <button type="button" class="theme" data-theme-pick="emerald" role="radio" aria-checked="false"><i class="sw emerald"></i>Panna<small>Emerald · cream</small></button>
+        <button type="button" class="theme" data-theme-pick="midnight" role="radio" aria-checked="false"><i class="sw midnight"></i>Raat<small>Midnight · gold</small></button>
+      </div>
+
+      <div class="editor-actions">
+        <button class="btn primary big" id="copyLinkBtn" type="button">🔗 Guest link copy karo</button>
+        <button class="btn" id="whatsappBtn" type="button">WhatsApp pe bhejo</button>
+        <button class="btn" id="printBtn" type="button">🖨️ Print / PDF</button>
+        <button class="btn ghost" id="resetBtn" type="button">Saaf karo</button>
+      </div>
+      <p class="hint">Guest link khulte hi sirf card dikhega — editor nahi. Link ke andar hi details band hain, koi server nahi, koi login nahi.</p>
+    </section>
+
+    <section class="preview-wrap reveal" aria-label="Invitation preview">
+      <p class="preview-label" id="previewLabel">Live preview — jaise mehman ko dikhega</p>
+      <article class="card" id="inviteCard">
+        <div class="card-inner">
+          <div class="mandala" aria-hidden="true"></div>
+          <p class="blessing" id="pBlessing">Shri Ganeshaya Namah 🙏</p>
+          <p class="hosts" id="pHosts"></p>
+          <p class="together">ke shubh vivaah par aap sadar aamantrit hain</p>
+          <h2 class="names"><span id="pGroom">Aarav</span><span class="amp" aria-hidden="true">&amp;</span><span id="pBride">Priya</span></h2>
+          <div class="divider" aria-hidden="true"><span></span>✦<span></span></div>
+          <p class="when" id="pWhen"></p>
+          <p class="where" id="pWhere"></p>
+          <div class="countdown" id="countdown" aria-label="Countdown to the wedding">
+            <div><b id="cdD">–</b><span>din</span></div>
+            <div><b id="cdH">–</b><span>ghante</span></div>
+            <div><b id="cdM">–</b><span>minute</span></div>
+            <div><b id="cdS">–</b><span>second</span></div>
+          </div>
+          <p class="cd-note" id="cdNote"></p>
+          <div class="fn-list" id="fnList"></div>
+          <p class="message" id="pMessage"></p>
+          <p class="card-foot">💍 ShaadiDost se bana · pyaar ke saath</p>
+        </div>
+      </article>
+
+      <section class="panel rsvp" id="rsvpPanel" aria-labelledby="rsvpTitle">
+        <h2 id="rsvpTitle">💌 RSVP — aa rahe ho?</h2>
+        <div class="field-row">
+          <label>Tumhara naam
+            <input id="rsvpName" type="text" maxlength="40" placeholder="Apna naam likho">
+          </label>
+          <label>Kitne log aaoge?
+            <select id="rsvpGuests">
+              <option value="1">Sirf main (1)</option>
+              <option value="2">2 log</option>
+              <option value="3">3 log</option>
+              <option value="4">4 log</option>
+              <option value="5">5+ log</option>
+            </select>
+          </label>
+        </div>
+        <div class="rsvp-actions">
+          <button class="btn primary" id="rsvpYes" type="button">Haan, pakka aaunga 🎉</button>
+          <button class="btn ghost" id="rsvpNo" type="button">Nahi aa paunga</button>
+        </div>
+        <p class="hint">RSVP isi device pe save hota hai aur WhatsApp message taiyaar kar deta hai — host ko bhejna tumhare haath mein hai.</p>
+        <div id="rsvpList" class="rsvp-list" aria-live="polite"></div>
+      </section>
+
+      <button class="btn ghost make-own" id="makeOwnBtn" type="button" hidden>✨ Apna invitation banao</button>
+    </section>
+  </div>
+
+  <section class="how reveal" aria-labelledby="howTitle">
+    <h2 id="howTitle">Kaise kaam karta hai?</h2>
+    <ol>
+      <li><b>Details bharo</b><span>Naam, tareekh, venue, functions — preview saath-saath badalta hai.</span></li>
+      <li><b>Theme chuno</b><span>Genda, Gulab, Panna ya Raat — har theme ka apna rang-roop.</span></li>
+      <li><b>Link bhejo</b><span>Guest link WhatsApp pe bhejo; mehman ko sirf card + countdown + RSVP dikhega.</span></li>
+    </ol>
+  </section>
+</main>
+
+<footer>
+  <p>ShaadiDost — card banao, link bhejo. Draft aur RSVP sirf tumhare browser mein rehte hain.</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
