@@ -1,4 +1,4 @@
-# ShaadiDost — Wedding Invitation Maker 💍
+# WeddingInvite Studio — Wedding Invitation Maker 💍
 
 **Card banao, link bhejo.** A premium digital wedding invitation maker that runs
 100% in the browser — no login, no server, no printing.

@@ -1,5 +1,5 @@
 'use strict';
-/* ShaadiDost — wedding invitation maker. Draft + RSVP in localStorage;
+/* WeddingInvite Studio — wedding invitation maker. Draft + RSVP in localStorage;
    guest link carries the whole invitation in the URL hash (no server). */
 
 var FN_NAMES = ['Haldi', 'Sangeet', 'Reception'];
@@ -182,7 +182,7 @@ if (typeof document !== 'undefined') (function () {
       return '<div class="fn-card"><b>' + icons[x.i] + ' ' + FN_NAMES[x.i] + '</b><span>' +
         esc(d || 'Tareekh jald') + (x.f.time ? '<br>' + fmtTime(x.f.time) : '') + '</span></div>';
     }).join('') : '<p class="fn-empty">Functions ki jaankari jald aayegi.</p>';
-    document.title = (state.groom || 'Dulha') + ' weds ' + (state.bride || 'Dulhan') + ' — ShaadiDost Invitation';
+    document.title = (state.groom || 'Dulha') + ' weds ' + (state.bride || 'Dulhan') + ' — WeddingInvite Studio Invitation';
     tickCountdown();
   }
 
